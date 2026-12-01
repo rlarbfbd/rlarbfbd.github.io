@@ -1,0 +1,32 @@
+name: Refresh security news
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-security-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Read feeds and public notices
+        run: python3 _tools/collect_news.py security-feed.json
+      - name: Publish changed headlines
+        run: |
+          if ! git diff --quiet -- security-feed.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- security-feed.json
+            git commit -m "Refresh security headlines"
+            git push origin HEAD:main
+          fi
