@@ -1,0 +1,52 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#eef8ff">
+    <title>사이버보안 뉴스 브리핑 — 2026-12-01 · 임시 | 보안컨설팅 포트폴리오</title>
+    <meta name="description" content="rlarbfbd의 보안컨설팅 포트폴리오. 보안 실습 프로젝트와 보안뉴스 모니터링 기록.">
+    <link rel="stylesheet" href="style.css"></head><body>
+    <a class="skip" href="#main">본문으로 이동</a>
+    <header><div class="bar wrap"><a class="brand" href="index.html"><i class="mark" aria-hidden="true"></i>임시<span>/ Security Folio</span></a>
+    <nav aria-label="주 메뉴"><a href="index.html">대시보드</a><a href="projects.html">프로젝트</a><a href="news.html" aria-current="page">보안뉴스</a></nav><a class="git" href="https://github.com/rlarbfbd">GitHub ↗</a></div></header>
+    <main class="wrap" id="main"><article class="report"><a href="news.html">‹ 보안뉴스 목록</a><h1>사이버보안 뉴스 브리핑 — 2026-12-01</h1>
+      <p class="scope">조사 기준: 2026-12-01 06:57 KST / 최근 24시간 및 후속 발표. 날짜는 2026년 기준. 조치방안은 별도 표시가 없는 한 실무 제안이며 기관 공식 권고가 아님.</p><h2>1. 오늘의 핵심 정리</h2>
+      <table><thead><tr><th>우선순위</th><th>주제</th><th>실무적으로 확인할 사항</th></tr></thead>
+      <tbody><tr><td>1</td><td><a href="#issue-1">인터넷우체국 피해 약 73만 명으로 확대</a></td><td>API 인가·대량 조회 탐지</td></tr><tr><td>2</td><td><a href="#issue-2">한국거래소 상장공시시스템 침해</a></td><td>공시 시스템 무결성</td></tr><tr><td>3</td><td><a href="#issue-3">금융투자협회 외부 공격 시도</a></td><td>침해 성공 여부 검증</td></tr><tr><td>4</td><td><a href="#issue-4">퍼블로그 회원정보 유출</a></td><td>비밀번호 보호·DB 접근통제</td></tr><tr><td>5</td><td><a href="#issue-5">KT스카이라이프 고객정보 유출</a></td><td>업무시스템 권한·마스킹</td></tr><tr><td>6</td><td><a href="#issue-6">크레버스 수탁사 침해 피해 확인</a></td><td>수탁사 계정·연동 통제</td></tr><tr><td>7</td><td><a href="#issue-7">플라이빗 비정상 가입 시도</a></td><td>가입 자동화·본인확인</td></tr></tbody></table><p><b>종합 시사점</b> 개인정보 피해 범위 재산정, 금융 업무시스템 무결성, 수탁사 접근권한 관리가 핵심임.</p>
+      <h2>2. 주요 보안사고 및 취약점</h2><section id="issue-1" class="incident"><h3>2-1. 인터넷우체국 피해 약 73만 명으로 확대</h3>
+          <p class="meta">중요도: 긴급 / 대상: 우정사업본부</p>
+          <p>발생·발표일: 피해 기간: 11-17~24 / 인지: 11-25 / 최초 발표: 11-28 / 추가 발표·보도: 11-30<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>기존 113,855명에서 약 73만 명으로 피해 집계가 확대됨. 등기 발송인·수취인의 이름, 주소, 전화번호가 대상임. 기관 설명상 금융정보는 포함되지 않으며 구체적인 취약점은 미공개임.</p>
+          <h4>시사점 및 대응 방안</h4><p>새로운 침입이 아니라 기존 사고의 피해 범위 확대이며 대량 조회 탐지가 중요함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> API·웹·DB 로그 보존 및 비정상 조회 차단.</li><li><strong>단기</strong> 요청자별 인가와 조회량 제한 검증.</li><li><strong>재발 방지</strong> 대량 조회 경보 및 피해 범위 재산정 절차 마련.</li><li><strong>증적</strong> 조회 로그, 인가 테스트, 경보 기록.</li></ul><a class="text-link" href="https://www.dailysecu.com/news/articleView.html?idxno=209858">기사 원문 ↗</a></section><section id="issue-2" class="incident"><h3>2-2. 한국거래소 상장공시시스템 침해</h3>
+          <p class="meta">중요도: 높음 / 대상: 한국거래소</p>
+          <p>발생·발표일: 발생: 11-27경 / 공지·보도: 11-30 / 신고일: 미확인<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>상장공시시스템에 악성코드가 삽입된 것으로 기관이 공지함. 138명의 이름과 회사 전화번호가 유출됨. 접근 경로 차단과 로그 보존, 피해자 통지가 진행됨.</p>
+          <h4>시사점 및 대응 방안</h4><p>공시 업무시스템의 무결성과 외부 접근통제를 함께 검증해야 함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> 침해 서버 격리 및 로그·악성 파일 보존.</li><li><strong>단기</strong> 배포 파일 무결성 및 관리자 권한 검증.</li><li><strong>재발 방지</strong> 파일 변경 경보와 공시 시스템 분리 점검.</li><li><strong>증적</strong> 파일 해시, 배포 이력, 관리자 로그.</li></ul><a class="text-link" href="https://www.boannews.com/news/articleView.html?idxno=147629">기사 원문 ↗</a></section><section id="issue-3" class="incident"><h3>2-3. 금융투자협회 외부 공격 시도</h3>
+          <p class="meta">중요도: 높음 / 대상: 금융투자협회</p>
+          <p>발생·발표일: 시도: 11-27 이후 주말 / 보도: 11-30 13:46(기사 목록) / 신고일: 미확인<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>외부 공격 시도를 확인해 금융감독원에 신고한 것으로 보도됨. 실제 침해 및 개인정보 유출 여부는 조사 중임. 한국거래소 사고와 동일 공격자 또는 AI 활용 여부는 확인되지 않음.</p>
+          <h4>시사점 및 대응 방안</h4><p>공격 시도와 침해 성공을 구분하고 금융기관 간 침해지표 공유를 검토해야 함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> WAF·인증 로그 보존 및 의심 접근 제한.</li><li><strong>단기</strong> 외부 API 및 관리자 접근권한 점검.</li><li><strong>재발 방지</strong> 침해지표 공유 및 탐지 규칙 검증.</li><li><strong>증적</strong> 신고 기록, 로그, 탐지 테스트.</li></ul><a class="text-link" href="https://www.dailysecu.com/news/articleView.html?idxno=209841">기사 원문 ↗</a></section><section id="issue-4" class="incident"><h3>2-4. 퍼블로그 회원정보 유출</h3>
+          <p class="meta">중요도: 높음 / 대상: 퍼블로그</p>
+          <p>발생·발표일: 발생: 11-09~10 / 인지: 11-26 / 공지·보도: 11-30<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>회원 DB에 비인가 접근이 발생한 것으로 공지됨. 이름, 비밀번호, 이메일, 전화번호, 기기 식별번호 등이 유출 대상임. 결제정보는 제외됐다는 회사 설명이며 피해 인원과 비밀번호 저장 방식은 미확인임.</p>
+          <h4>시사점 및 대응 방안</h4><p>비밀번호 재사용에 따른 계정 탈취 위험을 관리해야 함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> 침해 경로 차단, 세션 회수 및 비밀번호 재설정 검토.</li><li><strong>단기</strong> 솔트 기반 안전한 해시 및 DB 최소권한 검증.</li><li><strong>재발 방지</strong> 인증 이상행위 및 DB 반출 경보 운영.</li><li><strong>증적</strong> 세션 회수 기록, 해시 설정, DB 감사로그.</li></ul><a class="text-link" href="https://www.boannews.com/news/articleView.html?idxno=147635">기사 원문 ↗</a></section><section id="issue-5" class="incident"><h3>2-5. KT스카이라이프 고객정보 유출</h3>
+          <p class="meta">중요도: 높음 / 대상: KT스카이라이프</p>
+          <p>발생·발표일: 발생: 11-27 / 공지·보도: 11-30 / 신고일: 미확인<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>업무시스템에 외부 비인가 접근이 발생함. 고객관리번호와 일부 가려진 이름·주소가 유출된 것으로 공지됨. 피해 규모와 상세 경위는 조사 중임.</p>
+          <h4>시사점 및 대응 방안</h4><p>마스킹된 정보도 다른 정보와 결합될 위험이 있으므로 접근통제가 필요함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> 비인가 접근 차단 및 업무시스템 로그 보존.</li><li><strong>단기</strong> 고객 조회 권한과 마스킹 정책 검증.</li><li><strong>재발 방지</strong> 대량 조회 경보 및 권한 정기 검토.</li><li><strong>증적</strong> RBAC 권한표, 조회 로그, 마스킹 테스트.</li></ul><a class="text-link" href="https://www.boannews.com/news/articleView.html?idxno=147628">기사 원문 ↗</a></section><section id="issue-6" class="incident"><h3>2-6. 크레버스 수탁사 침해 피해 확인</h3>
+          <p class="meta">중요도: 높음 / 대상: 크레버스·메타엠</p>
+          <p>발생·발표일: 발생: 11-12 / 기업 공지: 11-30 / 보도: 12-01 검색 확인(정확한 게시 시각 미확인)<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>고객상담 수탁사 메타엠 침해로 전화번호 16건이 유출됐다는 기업 공지가 보도됨. 상담 시스템 관리 기능에 대한 비인가 접근이 확인됨. 다른 개인정보 반출 흔적은 확인되지 않았다는 회사 설명임.</p>
+          <h4>시사점 및 대응 방안</h4><p>수탁사 관리자 계정과 시스템 연동 구간의 통제가 중요함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> 수탁사 계정 회수 및 연동 로그 보존.</li><li><strong>단기</strong> 고객사별 권한 분리와 연동 인증정보 교체 검토.</li><li><strong>재발 방지</strong> 수탁사 정기 점검 및 사고 통보 절차 검증.</li><li><strong>증적</strong> 계정 회수 기록, 연동 로그, 계약상 통보 절차.</li></ul><a class="text-link" href="https://www.dailysecu.com/news/articleView.html?idxno=209861">기사 원문 ↗</a></section><section id="issue-7" class="incident"><h3>2-7. 플라이빗 비정상 가입 시도</h3>
+          <p class="meta">중요도: 높음 / 대상: 플라이빗</p>
+          <p>발생·발표일: 가입 중단: 11-29 22:13 / 공지·보도: 11-30 17:25<br>출처 구분: 언론 보도(기관 설명 인용, 공식 원문 직접 검증 미완료)</p>
+          <h4>사고 개요</h4><p>비정상 가입 시도가 반복돼 신규 가입을 중단함. 회사는 현재 실제 침해가 없다고 설명함. 12-07 09:00 재개 예정이나 변경 가능하며 이전 사고와의 연관성은 미확인임.</p>
+          <h4>시사점 및 대응 방안</h4><p>자동 가입 및 명의도용 가능성을 검증하되 실제 피해로 단정하지 않아야 함.</p>
+          <h4>구체적인 조치방안</h4><ul><li><strong>즉시</strong> 가입 로그 보존 및 비정상 요청 제한.</li><li><strong>단기</strong> 본인확인 절차와 요청량 제한 검증.</li><li><strong>재발 방지</strong> 가입 이상행위 경보와 재개 전 테스트.</li><li><strong>증적</strong> 가입 로그, 차단 정책, 재개 승인 기록.</li></ul><a class="text-link" href="https://www.dailysecu.com/news/articleView.html?idxno=209855">기사 원문 ↗</a></section>
+      <h2>3. 신규 보안 업데이트 및 긴급 경보</h2><p>신규 CVE·CVSS·패치 버전은 이번 조사에서 검증하지 못함. KISA 보호나라의 PHP2Shell 긴급 안내는 확인했으나 신규 게시일 미확인으로 신규 이슈 집계에서 제외함. CISA KEV는 403 접근 거부.</p><a class="text-link" href="https://www.boho.or.kr/">KISA 보호나라 ↗</a> · <a class="text-link" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV ↗</a>
+      <h2>4. 정부 정책 및 신규 가이드</h2><p>신규 확인 사항 없음(확인 범위 내).</p><p>보안뉴스·데일리시큐 기사 및 KISA 포털 확인. 개인정보위·과기정통부·국가사이버안보센터·금융위·금감원·금융보안원과 CISA Alerts·NIST NVD/CSRC·CERT/CC·MSRC·Cisco·Fortinet의 최신 개별 공식 발표는 검증 미완료. 신규 발표가 없다는 의미는 아님.</p><a class="text-link" href="https://chatgpt.com/share/6b0ea153-7684-83e8-b371-d166e6a68b0e">ChatGPT 공유본 ↗</a></article></main><footer class="wrap"><b>임시 / Security Folio</b><a href="https://github.com/rlarbfbd">@rlarbfbd ↗</a></footer>
+    </body></html>
