@@ -1,0 +1,1 @@
+window.blogData = {"todos":[],"posts":[]};
