@@ -1,5 +1,110 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
+    "title": "플라이빗, 회원가입 보안 강화 완료...서비스 정상화",
+    "published": "2026-12-04 15:32:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209953",
+    "title": "김창오 KT CPO “AI 발전 속도 늦출순 없어…AI 위험 통제 역량이 미래 보안 경쟁력\"",
+    "published": "2026-12-04 13:24:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
+    "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+    "published": "2026-12-04 10:36:32",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209951",
+    "title": "손기욱 교수 “AI 데이터센터, 완벽한 방어보다 공격에도 살아남는 사이버회복력 확보해야”",
+    "published": "2026-12-04 09:04:04",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
+    "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
+    "published": "2026-12-04 08:13:25",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
+    "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
+    "published": "2026-12-04 08:05:34",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
+    "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
+    "published": "2026-12-04 07:58:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
+    "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
+    "published": "2026-12-04 07:53:55",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209944",
+    "title": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
+    "published": "2026-12-04 07:41:56",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73302",
+    "title": "TeamViewer 제품 보안 업데이트 권고",
+    "published": "2026-12-04",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73301",
+    "title": "Veeam 제품 보안 업데이트 권고",
+    "published": "2026-12-04",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73300",
+    "title": "IBM 제품 보안 업데이트 권고",
+    "published": "2026-12-04",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73299",
+    "title": "Django 제품 보안 업데이트 권고",
+    "published": "2026-12-04",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73298",
+    "title": "Spring 제품 보안 업데이트 권고",
+    "published": "2026-12-04",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
+    "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
+    "published": "2026-12-03 21:29:23",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
     "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
     "published": "2026-12-03 17:04:07",
@@ -560,62 +665,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209852",
-    "title": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출",
-    "published": "2026-11-30 15:09:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209850",
-    "title": "엔키화이트햇, 공모가 1만6500원 확정…AI 모의해킹 기술로 코스닥 입성",
-    "published": "2026-11-30 14:52:47",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209848",
-    "title": "랜섬웨어 차단 솔루션 앱체크, 일본 'ASPIC AI·클라우드 어워드' 사회공헌상 수상",
-    "published": "2026-11-30 14:48:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209842",
-    "title": "SK쉴더스-법무법인 동인, 업무협약 체결...보안 사고 분석부터 법률 대응까지 일원화",
-    "published": "2026-11-30 13:59:23",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209841",
-    "title": "한국거래소 이어 금융투자협회도 해킹 공격…금감원 신고, 피해 여부 조사",
-    "published": "2026-11-30 13:46:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209840",
-    "title": "일본 발전사 제라, 시스템 무단 접근으로 정보 428건 유출",
-    "published": "2026-11-30 11:31:23",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209837",
-    "title": "한국거래소 해킹…상장공시시스템에 악성코드 삽입, 138명 개인정보 유출",
-    "published": "2026-11-30 10:08:53",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209836",
-    "title": "[이혁중 CISO 칼럼] 클라우드 네이티브 기술과 보안 패러다임의 변화: IDC의 문법을 버려라",
-    "published": "2026-11-30 09:58:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791568",
     "title": "개인정보위, 직원들이 직접 인공지능으로 업무 개선에 나선다",
     "published": "2026-11-30",
@@ -635,20 +684,6 @@
     "published": "2026-11-30",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209833",
-    "title": "KISA 보호나라 침해사고 신고 시스템 일시 중단…이메일로 대체 접수",
-    "published": "2026-11-29 18:32:11",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209832",
-    "title": "다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인",
-    "published": "2026-11-29 18:25:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976669",
