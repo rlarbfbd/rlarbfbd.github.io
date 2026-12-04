@@ -1,5 +1,96 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+    "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+    "published": "2026-12-05 00:32:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
+    "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
+    "published": "2026-12-04 23:50:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
+    "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
+    "published": "2026-12-04 23:39:00",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
+    "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+    "published": "2026-12-04 23:18:29",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+    "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
+    "published": "2026-12-04 23:11:38",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
+    "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
+    "published": "2026-12-04 18:07:28",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+    "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
+    "published": "2026-12-04 18:01:27",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
+    "title": "윌로그, 국방혁신기술보안협회-한국해군과학기술학회와 국방 물류 보안 협력",
+    "published": "2026-12-04 17:55:51",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
+    "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
+    "published": "2026-12-04 17:50:40",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
+    "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
+    "published": "2026-12-04 17:48:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
+    "title": "AI스페라, AI·위협 인텔리전스 결합한 '크리미널 IP SBOM' 개발 방향 발표",
+    "published": "2026-12-04 17:24:40",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
+    "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
+    "published": "2026-12-04 17:19:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
+    "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
+    "published": "2026-12-04 17:12:38",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
     "title": "플라이빗, 회원가입 보안 강화 완료...서비스 정상화",
     "published": "2026-12-04 15:32:59",
@@ -546,83 +637,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209870",
-    "title": "통합 보안 관제 플랫폼 ‘시큐디움’ 앞세운 SK쉴더스, IDC MSS 평가 리더 선정",
-    "published": "2026-12-01 14:41:24",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209869",
-    "title": "안랩, ‘안랩 AI 플러스’ 출시로 차세대 보안 사업 본격화",
-    "published": "2026-12-01 14:17:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209868",
-    "title": "엔키화이트햇, 상시 보안 플랫폼 ‘오펜(OFFen)’으로 2026 대한민국 SW대상 대통령상 수상",
-    "published": "2026-12-01 14:08:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209867",
-    "title": "지란지교소프트, 제24회 오피스키퍼 보안세미나 성료…2027년 AI 보안 위협과 제도 변화 대응 전략 제시",
-    "published": "2026-12-01 12:45:06",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209866",
-    "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근권한 회수",
-    "published": "2026-12-01 10:39:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209865",
-    "title": "여행 플랫폼 민다, 여행자·파트너 개인정보 유출…이름·전화번호 등 노출",
-    "published": "2026-12-01 10:35:30",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209864",
-    "title": "퍼블로그 해킹…고객 아이디·비밀번호·휴대전화번호 등 개인정보 유출",
-    "published": "2026-12-01 10:19:12",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209863",
-    "title": "[전문가 칼럼-12] API는 달라졌는데, 취약점은 왜 낯익을까 ②",
-    "published": "2026-12-01 09:46:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209861",
-    "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
-    "published": "2026-12-01 01:19:21",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209860",
-    "title": "[논란 체크] 금융보안원 버그바운티 신뢰성 논란…화이트해커 “설명 없는 무효 판정”vs금보원 “정상적 평가·문의 대응”",
-    "published": "2026-12-01 01:01:51",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209859",
-    "title": "중국·북한 해커들, AI 해킹 도구 ‘아르텍스’로 전 세계 공격…한국 금융기관도 표적",
-    "published": "2026-12-01 00:05:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72337",
     "title": "Jenkins 제품 보안 업데이트 권고",
     "published": "2026-12-01",
@@ -649,20 +663,6 @@
     "published": "2026-12-01",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209858",
-    "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜 몰랐나",
-    "published": "2026-11-30 23:39:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209856",
-    "title": "[이슈 분석] RSA-2048 해독설에 글로벌 암호학계 긴장…국내 전문가들 “국가 양자보안 전략 서둘러야”",
-    "published": "2026-11-30 17:50:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791568",
