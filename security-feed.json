@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+    "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+    "published": "2026-12-05 12:08:39",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
+    "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
+    "published": "2026-12-05 11:43:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
+    "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
+    "published": "2026-12-05 11:36:25",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+    "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
+    "published": "2026-12-05 11:24:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
+    "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
+    "published": "2026-12-05 11:12:25",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+    "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+    "published": "2026-12-05 10:48:52",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
     "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
     "published": "2026-12-05 00:32:50",
@@ -591,48 +633,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
     "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
     "published": "2026-12-01 20:02:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
-    "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-    "published": "2026-12-01 19:55:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878",
-    "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
-    "published": "2026-12-01 19:05:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209877",
-    "title": "[단독] ERP 소프트웨어 기업 엔터인 해킹…임직원·거래처 등 개인정보 7천여 건 유출",
-    "published": "2026-12-01 18:54:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209875",
-    "title": "NordVPN 차세대 안티바이러스, 연간 피싱 사이트 92% 차단 및 오탐 0건 기록",
-    "published": "2026-12-01 15:34:13",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209873",
-    "title": "엑스게이트, 앤트로픽 AI 활용해 신규 보안 취약점 발굴",
-    "published": "2026-12-01 15:12:17",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209871",
-    "title": "카스퍼스키, SOC 위협 탐지 역량 높이는 ‘탐지 엔지니어링 서비스’ 공개",
-    "published": "2026-12-01 14:58:58",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
