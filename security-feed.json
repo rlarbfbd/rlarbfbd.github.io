@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
+    "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
+    "published": "2026-12-05 18:27:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
+    "title": "과기정통부, 내년 민간 정보보호 예산 5,265억원…AI 해킹 대응에 1,750억원 규모 신규 사업 추진",
+    "published": "2026-12-05 18:16:14",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
+    "title": "AI 해킹 시대, 대한민국 ‘보안 주권’ 어떻게 확보할 것인가…산학연 전문가 정책 모색",
+    "published": "2026-12-05 17:52:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
+    "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+    "published": "2026-12-05 17:44:46",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
+    "title": "정부, 양자내성암호(PQC) 전환 가속화…민간기업 전환 가이드라인 마련 추진",
+    "published": "2026-12-05 17:37:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
+    "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
+    "published": "2026-12-05 17:30:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
+    "title": "내년부터 코스피·코스닥 상장사 정보보호 공시 의무 확대…기업 보안 투자 투명성 높인다",
+    "published": "2026-12-05 17:23:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
+    "title": "정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확보·공급 추진",
+    "published": "2026-12-05 17:19:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
+    "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
+    "published": "2026-12-05 17:10:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
+    "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+    "published": "2026-12-05 17:03:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+    "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+    "published": "2026-12-05 16:35:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+    "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
+    "published": "2026-12-05 15:44:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
     "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
     "published": "2026-12-05 12:08:39",
@@ -518,62 +602,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209891",
-    "title": "펜타시큐리티, 개발자 컨퍼런스 ‘PENCAKE 2026’ 개최…AI 시대 개발·보안 혁신 모색",
-    "published": "2026-12-02 08:25:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209890",
-    "title": "씨큐비스타, AI 악용 데이터 유출 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
-    "published": "2026-12-02 08:21:47",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209889",
-    "title": "연말 쇼핑 시즌 노리는 해커들…AI 활용해 2주 걸릴 공격 10시간 만에 수행",
-    "published": "2026-12-02 08:18:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209888",
-    "title": "S2W, 싱가포르 정부기관과 안보·보안 AI 솔루션 3년 공급 재계약",
-    "published": "2026-12-02 08:02:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
-    "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
-    "published": "2026-12-02 07:57:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
-    "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
-    "published": "2026-12-02 07:53:33",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209885",
-    "title": "스틸리언 연구원, ‘화이트햇 2026’ 해킹방어대회 대학생부 1위…국방부장관상 수상",
-    "published": "2026-12-02 07:45:11",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
-    "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
-    "published": "2026-12-02 00:06:21",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791980",
     "title": "개인정보 분쟁조정위원장에 최경진 교수 위촉",
     "published": "2026-12-02",
@@ -607,34 +635,6 @@
     "published": "2026-12-02",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209883",
-    "title": "‘화이트햇 2026’ 개최…AI 시대 사이버 전장 주도권 확보 전략 모색",
-    "published": "2026-12-01 20:41:12",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209882",
-    "title": "국방반도체법 12월 10일 시행…핵심 전략기술 유출 방지·공급망 보안 강화",
-    "published": "2026-12-01 20:32:35",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209881",
-    "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
-    "published": "2026-12-01 20:10:50",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
-    "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
-    "published": "2026-12-01 20:02:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72337",
