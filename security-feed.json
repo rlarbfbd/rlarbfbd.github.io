@@ -1,5 +1,61 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+    "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+    "published": "2026-12-06 11:03:52",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
+    "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
+    "published": "2026-12-06 10:57:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+    "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
+    "published": "2026-12-06 10:53:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209998",
+    "title": "일본 오사카가스, 해킹 확인 후 온라인 서비스 9개 중단…가스·전력 공급은 정상",
+    "published": "2026-12-06 10:47:56",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209996",
+    "title": "오픈AI·앤트로픽, 인터넷 암호 일부서 수학적 약점 발견…양자내성암호 전환 2027년 상반기로 앞당겨",
+    "published": "2026-12-06 10:35:09",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209995",
+    "title": "믹스패널, 미디어 업로드 기능 통해 침입…공격 시작 나흘 뒤 이상 활동 탐지",
+    "published": "2026-12-06 10:29:38",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209994",
+    "title": "파이프드림에서 탈취한 API 키로 외부 서비스 접근…퍼플렉시티 고객 슬랙 키도 노출",
+    "published": "2026-12-06 10:25:28",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209993",
+    "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+    "published": "2026-12-06 10:06:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
     "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
     "published": "2026-12-05 18:27:12",
@@ -542,62 +598,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
     "title": "레드햇-IBM, AWS 마켓플레이스에 오픈소스 보안 솔루션 ‘라이트웰 네트워크’ 출시",
     "published": "2026-12-02 14:05:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
-    "title": "크립토랩-서울대, 암호화 상태로 지형 분석하는 동형암호 기술 ‘HEarth’ 개발",
-    "published": "2026-12-02 13:51:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
-    "title": "HPE, 양자내성 암호화·실시간 데이터 분석 강화한 ‘논스톱 서버’ 3종 공개",
-    "published": "2026-12-02 13:44:50",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209900",
-    "title": "코헤시티 데이터 보호 기술, AWS 백업에 통합...온프레미스 워크로드 보호 확대",
-    "published": "2026-12-02 13:36:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
-    "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
-    "published": "2026-12-02 13:17:53",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
-    "title": "기업 AI 성패 가르는 1순위는 ‘보안·거버넌스’, 2순위는 ‘데이터 정비’",
-    "published": "2026-12-02 12:57:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209896",
-    "title": "[김승주 교수 칼럼] AI가 암호를 무너뜨린다면, 우리 전자정부는 멈추지 않을 수 있나?",
-    "published": "2026-12-02 08:47:23",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209893",
-    "title": "포티넷, OT 보안 플랫폼 평가서 4년 연속 리더 선정…산업시설 AI 보안 강화",
-    "published": "2026-12-02 08:39:18",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209892",
-    "title": "아카마이, 기업 AI 에이전트 보안 강화…과도한 접근 권한·비인가 AI 사용 통제",
-    "published": "2026-12-02 08:34:32",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
