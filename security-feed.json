@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
+    "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+    "published": "2026-12-06 16:12:20",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+    "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+    "published": "2026-12-06 16:04:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
+    "title": "에프앤가이드 개인정보 유출 사고…금융정보 서비스 4종 영향, 피해 규모 조사 중",
+    "published": "2026-12-06 15:26:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
+    "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+    "published": "2026-12-06 14:09:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
+    "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+    "published": "2026-12-06 13:59:47",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
+    "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
+    "published": "2026-12-06 13:54:09",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
+    "title": "일본 홋코쿠은행 방문예약 정보 유출",
+    "published": "2026-12-06 13:51:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
+    "title": "미즈노 체육시설 해킹, 일본 지자체로 영향 확산…보호자 이름·학교명까지 유출 우려",
+    "published": "2026-12-06 13:48:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
+    "title": "해비치호텔앤드리조트 해킹…호텔·골프장 4곳 개인정보 유출 관련 공지",
+    "published": "2026-12-06 13:41:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
     "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
     "published": "2026-12-06 11:03:52",
@@ -532,74 +595,11 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
-    "title": "프로야구 NC 다이노스 홈페이지 해킹…접속 키 유출로 회원 개인정보 대거 노출",
-    "published": "2026-12-03 07:21:10",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209914",
-    "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
-    "published": "2026-12-03 07:08:13",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
-    "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
-    "published": "2026-12-03 06:54:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72341",
     "title": "Spring 제품 보안 업데이트 권고",
     "published": "2026-12-03",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
-    "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
-    "published": "2026-12-02 17:14:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
-    "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
-    "published": "2026-12-02 16:57:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
-    "title": "기업 79%가 AI 에이전트 실무 도입...전용 보안 솔루션 구축은 2%에 그쳐",
-    "published": "2026-12-02 14:40:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
-    "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
-    "published": "2026-12-02 14:09:59",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
-    "title": "AWS-오픈AI, 기업용 AI 보안과 현장 구축 지원 협력 확대",
-    "published": "2026-12-02 14:08:34",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
-    "title": "레드햇-IBM, AWS 마켓플레이스에 오픈소스 보안 솔루션 ‘라이트웰 네트워크’ 출시",
-    "published": "2026-12-02 14:05:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791980",
