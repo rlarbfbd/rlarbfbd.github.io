@@ -1,5 +1,117 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210058",
+    "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
+    "published": "2026-12-08 08:23:36",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210057",
+    "title": "러시아서 발견된 백도어, 2022년부터 활동…악성코드 세 종류의 연결고리 확인",
+    "published": "2026-12-08 00:47:39",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210056",
+    "title": "미 FBI, 정찰부터 자료 반출까지 AI로 자동화한 사이버 공격 경고",
+    "published": "2026-12-08 00:42:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+    "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환경 점검 필요",
+    "published": "2026-12-08 00:36:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210054",
+    "title": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장",
+    "published": "2026-12-08 00:33:53",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210053",
+    "title": "과기정통부, 한·아세안 사이버보안 협력 강화 추진…8일 아세안 사무총장 면담",
+    "published": "2026-12-08 00:17:29",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
+    "title": "KISA, 건설 현장 AI CCTV 성능평가 신설…검증된 물리보안 제품 도입 확대",
+    "published": "2026-12-08 00:13:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
+    "title": "과기정통부, LG에너지솔루션·LG CNS·NHN클라우드 침해사고 조사…민관합동조사단 구성 가능성",
+    "published": "2026-12-08 00:06:29",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
+    "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
+    "published": "2026-12-07 23:44:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210049",
+    "title": "개인정보위, 내년 2월부터 개인정보 본인전송요구권 전 산업 분야로 확대",
+    "published": "2026-12-07 23:39:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+    "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+    "published": "2026-12-07 23:29:43",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210047",
+    "title": "레고랜드 코리아, 추가 해킹 피해 확인…입장권 바코드 노출에 무단 사용 우려",
+    "published": "2026-12-07 23:02:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
+    "title": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
+    "published": "2026-12-07 22:51:06",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
+    "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+    "published": "2026-12-07 22:40:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
+    "title": "[단독] 행복ICT 해킹, 2022년 서비스 종료한 김포로컬푸드 개인정보까지 유출 정황",
+    "published": "2026-12-07 22:30:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
+    "title": "행복ICT 서버 해킹…세종로컬푸드 회원·생산자 개인정보 유출 우려",
+    "published": "2026-12-07 22:16:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
     "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
     "published": "2026-12-07 17:13:48",
@@ -166,6 +278,13 @@
     "published": "2026-12-07",
     "source": "KISA",
     "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73303",
+    "title": "NVIDIA 제품 보안 업데이트 권고",
+    "published": "2026-12-07",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
@@ -469,104 +588,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
-    "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
-    "published": "2026-12-04 17:50:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
-    "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
-    "published": "2026-12-04 17:48:19",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
-    "title": "AI스페라, AI·위협 인텔리전스 결합한 '크리미널 IP SBOM' 개발 방향 발표",
-    "published": "2026-12-04 17:24:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
-    "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
-    "published": "2026-12-04 17:19:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
-    "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
-    "published": "2026-12-04 17:12:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
-    "title": "플라이빗, 회원가입 보안 강화 완료...서비스 정상화",
-    "published": "2026-12-04 15:32:59",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209953",
-    "title": "김창오 KT CPO “AI 발전 속도 늦출순 없어…AI 위험 통제 역량이 미래 보안 경쟁력\"",
-    "published": "2026-12-04 13:24:05",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
-    "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
-    "published": "2026-12-04 10:36:32",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209951",
-    "title": "손기욱 교수 “AI 데이터센터, 완벽한 방어보다 공격에도 살아남는 사이버회복력 확보해야”",
-    "published": "2026-12-04 09:04:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
-    "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
-    "published": "2026-12-04 08:13:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
-    "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
-    "published": "2026-12-04 08:05:34",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
-    "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
-    "published": "2026-12-04 07:58:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
-    "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
-    "published": "2026-12-04 07:53:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209944",
-    "title": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
-    "published": "2026-12-04 07:41:56",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73302",
     "title": "TeamViewer 제품 보안 업데이트 권고",
     "published": "2026-12-04",
@@ -600,20 +621,6 @@
     "published": "2026-12-04",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
-    "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
-    "published": "2026-12-03 21:29:23",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
-    "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
-    "published": "2026-12-03 17:04:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72341",
