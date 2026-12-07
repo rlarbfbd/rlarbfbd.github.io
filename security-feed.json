@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210015",
+    "title": "KISIA, 전국 5개 권역서 보안교육…보안기업 16개사 참여해 현장 상담 686건",
+    "published": "2026-12-07 08:48:35",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210013",
+    "title": "[이혁중 CISO 칼럼] 클라우드와 CDN으로 이동하는 AI시대의 보안전선",
+    "published": "2026-12-07 08:12:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210012",
+    "title": "[부고] 장지웅 전력거래소 정보보안실장 부친상",
+    "published": "2026-12-07 08:04:26",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+    "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
+    "published": "2026-12-07 07:43:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792519",
+    "title": "내 개인정보는 내 뜻대로, 내년 2월부터 본인전송요구권 민간 전 분야 본격 시행!",
+    "published": "2026-12-07",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
     "published": "2026-12-06 16:12:20",
@@ -563,34 +598,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209921",
     "title": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
     "published": "2026-12-03 10:53:43",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209920",
-    "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
-    "published": "2026-12-03 10:45:22",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209919",
-    "title": "원격지원 경로 뚫린 에어스메디컬…해커, 시스템 접속정보 노려 환자 개인정보 1만2997명 유출",
-    "published": "2026-12-03 10:38:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209918",
-    "title": "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들",
-    "published": "2026-12-03 10:16:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
-    "title": "티오더 해킹, 가맹점 비밀번호·계좌번호 털리고 고객 방문 기록까지 유출",
-    "published": "2026-12-03 07:33:57",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
