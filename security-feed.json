@@ -1,5 +1,124 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
+    "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
+    "published": "2026-12-07 17:13:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210040",
+    "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
+    "published": "2026-12-07 16:54:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210037",
+    "title": "라온시큐어, 원해커·원태그 '인공지능 제품·서비스 확인서' 획득",
+    "published": "2026-12-07 16:09:27",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210035",
+    "title": "GS네오텍, AWS re:Invent 2026 기술 대회서 보안·AI 부문 전원 입상",
+    "published": "2026-12-07 15:58:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210034",
+    "title": "파이오링크-망고부스트, 온프레미스 AI 팩토리 보안 사업 협력",
+    "published": "2026-12-07 15:47:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210032",
+    "title": "두산 디지털이노베이션BU, AWS MSP 프로그램 인증 취득",
+    "published": "2026-12-07 15:22:27",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210030",
+    "title": "\"AI 해킹에 AI로 맞선다\"…타이거팀, AI 자율 모의해킹 서비스 ‘ARTEX 타이거팀 에디션’ 본격 제공",
+    "published": "2026-12-07 15:12:39",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210029",
+    "title": "KX넥스지, 양자내성암호(PQC) 기반 저궤도위성 통신 보안기술 개발 착수",
+    "published": "2026-12-07 14:51:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210027",
+    "title": "아우토크립트, CES 2027서 로봇·방산 등 피지컬 AI 보안 기술 공개",
+    "published": "2026-12-07 14:35:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210026",
+    "title": "보안 요건 못 맞춘 중소중견기업 97%, 계약 지연·상실 겪어",
+    "published": "2026-12-07 14:17:27",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210025",
+    "title": "포티넷, 기업 양자내성암호(PQC) 조기 도입 권고...8단계 전환 로드맵 공개",
+    "published": "2026-12-07 14:09:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210024",
+    "title": "AWS, 온프레미스 클로드·매니지드 에이전트 서비스로 기업용 AI 보안 강화",
+    "published": "2026-12-07 13:46:06",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210021",
+    "title": "HPE, 에이전틱 AI 시대 겨냥한 자율형 네트워크·보안 신기능 공개",
+    "published": "2026-12-07 13:28:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210023",
+    "title": "[이슈 체크] NHN클라우드 광주 리전 해킹, AI 침투 도구 ‘아르텍스’ 연관 정황…공격 관련 IP서 콘솔 포착",
+    "published": "2026-12-07 13:26:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210019",
+    "title": "LG그룹 해킹 비상…LG엔솔 생산 중단, LG CNS 클라우드PC 침해 여파로 LG그룹 주요 계열사 긴급 보안 대응",
+    "published": "2026-12-07 12:20:02",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210018",
+    "title": "[이슈] LG에너지솔루션, 9일 만에 또 해킹…전 세계 배터리 생산시설 멈췄다",
+    "published": "2026-12-07 12:06:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210017",
+    "title": "[긴급] LG CNS, 일부 LG 계열사 클라우드PC서 해킹 의심 정황…접속 일시 중단",
+    "published": "2026-12-07 11:38:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210015",
     "title": "KISIA, 전국 5개 권역서 보안교육…보안기업 16개사 참여해 현장 상담 686건",
     "published": "2026-12-07 08:48:35",
@@ -28,11 +147,25 @@
     "category": "보안뉴스"
   },
   {
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977393",
+    "title": "'내 개인정보 보내달라' 내년 2월부터 민간기업에도 요구 가능",
+    "published": "2026-12-07",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792519",
     "title": "내 개인정보는 내 뜻대로, 내년 2월부터 본인전송요구권 민간 전 분야 본격 시행!",
     "published": "2026-12-07",
     "source": "개인정보보호위원회",
     "category": "정부정책"
+  },
+  {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2664",
+    "title": "한국인터넷진흥원, 지능형 폐쇄회로 텔레비전(CCTV)으로 건설 현장 안전사고 예방 나선다",
+    "published": "2026-12-07",
+    "source": "KISA",
+    "category": "기관 발표"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
@@ -479,125 +612,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
     "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
     "published": "2026-12-03 17:04:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209938",
-    "title": "케이사인-우티마코, AI·양자 시대 제로트러스트 보안 세미나 개최",
-    "published": "2026-12-03 16:40:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209937",
-    "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-    "published": "2026-12-03 16:34:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209936",
-    "title": "KISIA, 정보보호 인재 교류 행사 ‘제3회 시큐리티아카데미 밋업데이’ 성료",
-    "published": "2026-12-03 16:27:00",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209935",
-    "title": "카스퍼스키, 기업 보안 통합 전환 현황 담은 글로벌 보고서 공개",
-    "published": "2026-12-03 16:08:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209934",
-    "title": "쿤텍, AI 공격 조기 탐지하는 ‘사이버 유인기만’ 기술 고도화",
-    "published": "2026-12-03 16:01:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209933",
-    "title": "[기고] AI가 앞당긴 Q-Day, 소프트웨어 보안만으로 버틸 수 있나",
-    "published": "2026-12-03 16:00:14",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209932",
-    "title": "엑스게이트 차세대 방화벽, ‘2026 TTA 시험인증대상’ 최우수상 수상",
-    "published": "2026-12-03 15:54:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209931",
-    "title": "엔키화이트햇, ‘2026 AI 해킹방어대회’ 문제 출제와 운영 마쳐",
-    "published": "2026-12-03 15:33:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209930",
-    "title": "액센츄어, 한 개 환경서 침해사고 조사…랜섬웨어 조직 ‘35GB 탈취’ 주장",
-    "published": "2026-12-03 13:45:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209929",
-    "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 촉구…AI 암호 연구에 공식 입장",
-    "published": "2026-12-03 13:40:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209927",
-    "title": "HPE 네트워크 관리 장비에 고정 자격증명…CVSS 10점 취약점 2건 패치",
-    "published": "2026-12-03 13:34:49",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209926",
-    "title": "폭스콘, 그룹 서버 해킹…공격자는 1,500만 달러 요구",
-    "published": "2026-12-03 13:31:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209925",
-    "title": "미 금융사 오세익웰스 해킹, 333만6,120명 영향…사회보장번호·계좌번호 노출 우려",
-    "published": "2026-12-03 13:28:32",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209924",
-    "title": "일본 락스루, 클라우드 두 곳서 정보 노출…회원 기록 511만 건 유출 가능성",
-    "published": "2026-12-03 13:26:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
-    "title": "[CISO 조찬세미나] 세일포인트 “인간과 AI 에이전트 보안, 하나의 통제체계로 관리해야”",
-    "published": "2026-12-03 12:48:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209922",
-    "title": "[CISO 조찬] 배승권 KISA 센터장 “AI는 24시간 내 취약점 무기화, 기업 조치는 43일...상시점검 체계 구축해야”",
-    "published": "2026-12-03 12:36:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209921",
-    "title": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
-    "published": "2026-12-03 10:53:43",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
