@@ -1,5 +1,96 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
+    "title": "랜섬웨어 조직 ‘더 젠틀맨’, 코스닥 상장 이차전지 부품기업 해킹 주장...관계기관 조사 필요",
+    "published": "2026-12-08 17:33:17",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+    "title": "NHN클라우드 해킹 여파 확산…페이코 개인·가맹점회원 약 606만명 개인정보 유출",
+    "published": "2026-12-08 17:17:14",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210076",
+    "title": "한국개인정보보호책임자협의회, 제9차 브릿지 포럼 열고 개인정보 유출 대응 논의",
+    "published": "2026-12-08 16:32:23",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210075",
+    "title": "[보안 기고] 발행 키는 누가 쥐는가...원화 스테이블코인 시대, 진짜 보안 과제는 '키 거버넌스'",
+    "published": "2026-12-08 15:53:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210074",
+    "title": "AWS, 자율 보안 서비스 'AWS Continuum' 기능 3종 추가",
+    "published": "2026-12-08 15:39:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210070",
+    "title": "BTQ 테크놀로지 \"양자 보안, 전환만큼 알고리즘 교체 가능한 구조가 핵심\"",
+    "published": "2026-12-08 15:05:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210069",
+    "title": "AWS, 글로벌 허니팟 분석 결과 공개...가장 빠르게 늘어나는 해킹 표적 된 AI 인프라",
+    "published": "2026-12-08 14:57:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
+    "title": "육상 업무망 뚫고 운항 중인 선박 멈춘다...싸이터, 2027 해양 사이버 위협 백서 발간",
+    "published": "2026-12-08 14:04:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210063",
+    "title": "인스피언, SAP 암호화 솔루션에 PQC 기술 적용 완료",
+    "published": "2026-12-08 13:39:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210062",
+    "title": "글로벌 물리보안 리더 80%, 3년 내 AI 영상보안 투자 확대할 것",
+    "published": "2026-12-08 13:26:16",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
+    "title": "2027년 AI 악용한 금융·공급망 해킹 확산...예측 보안으로 전환해야",
+    "published": "2026-12-08 13:14:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
+    "title": "파고네트웍스, 글로벌 관리형 보안 서비스 기업 100위…2년 연속 한국 기업 유일 선정",
+    "published": "2026-12-08 11:36:53",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
+    "title": "파르나스호텔, 9월 이어 또 개인정보 유출…“인수인계 때 누락된 관리자 계정 탈취 추정”",
+    "published": "2026-12-08 09:32:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210058",
     "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
     "published": "2026-12-08 08:23:36",
@@ -54,6 +145,27 @@
     "published": "2026-12-08 00:06:29",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2665",
+    "title": "한국인터넷진흥원, 자체 개발 랜섬웨어 복구 도구 3종으로 올해 약 162.7억 원 피해 예방",
+    "published": "2026-12-08",
+    "source": "KISA",
+    "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73305",
+    "title": "Atlassian 제품 보안 업데이트 권고",
+    "published": "2026-12-08",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73304",
+    "title": "Microsoft 제품 보안 업데이트 권고",
+    "published": "2026-12-08",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
@@ -493,97 +605,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
     "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
     "published": "2026-12-05 12:08:39",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
-    "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
-    "published": "2026-12-05 11:43:08",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
-    "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
-    "published": "2026-12-05 11:36:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
-    "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
-    "published": "2026-12-05 11:24:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
-    "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
-    "published": "2026-12-05 11:12:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
-    "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
-    "published": "2026-12-05 10:48:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
-    "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-    "published": "2026-12-05 00:32:50",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
-    "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-    "published": "2026-12-04 23:50:18",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
-    "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
-    "published": "2026-12-04 23:39:00",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
-    "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-    "published": "2026-12-04 23:18:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
-    "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
-    "published": "2026-12-04 23:11:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
-    "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
-    "published": "2026-12-04 18:07:28",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
-    "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
-    "published": "2026-12-04 18:01:27",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
-    "title": "윌로그, 국방혁신기술보안협회-한국해군과학기술학회와 국방 물류 보안 협력",
-    "published": "2026-12-04 17:55:51",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
