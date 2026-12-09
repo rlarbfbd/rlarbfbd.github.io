@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210089",
+    "title": "파수AI, 문서보안 솔루션 FED에 양자내성암호(PQC) 조기 적용",
+    "published": "2026-12-09 13:09:43",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210088",
+    "title": "KISIA, 정보보호 해외진출 협의체 2차 회의 개최",
+    "published": "2026-12-09 13:02:47",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210087",
+    "title": "[단독] 코스닥 상장사 미트박스글로벌 해킹…고객 이름·주소·휴대전화번호 등 개인정보 유출",
+    "published": "2026-12-09 12:52:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210086",
+    "title": "[단독] 해외송금업체 머니박스레밋 해킹…회사 운영자금 무단 이체에 고객 개인정보까지 유출",
+    "published": "2026-12-09 12:29:53",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210085",
+    "title": "국내 병·의원 등 136곳 해킹 침입 확인…‘나이트스파이어’ 랜섬웨어 공격 확산, 일부 병원 휴진까지",
+    "published": "2026-12-09 11:11:43",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210084",
+    "title": "에어스메디컬 해킹, 국내외 1만2,997명 개인정보 유출…환자 검사정보·소견까지",
+    "published": "2026-12-09 10:53:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210082",
+    "title": "코어시큐리티, AI 시대 보안인력 역량검증 혁신…‘Skill Intelligence’ 공개",
+    "published": "2026-12-09 10:25:00",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73307",
+    "title": "Microsoft 제품 보안 업데이트 권고",
+    "published": "2026-12-09",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73306",
+    "title": "SAP 제품 보안 업데이트 권고",
+    "published": "2026-12-09",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
     "title": "2026 제주 사이버보안 컨퍼런스 개최…공공기관 실태평가 대응 방안 제시",
     "published": "2026-12-08 17:53:26",
@@ -556,55 +619,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
     "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
     "published": "2026-12-05 17:44:46",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
-    "title": "정부, 양자내성암호(PQC) 전환 가속화…민간기업 전환 가이드라인 마련 추진",
-    "published": "2026-12-05 17:37:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
-    "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
-    "published": "2026-12-05 17:30:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
-    "title": "내년부터 코스피·코스닥 상장사 정보보호 공시 의무 확대…기업 보안 투자 투명성 높인다",
-    "published": "2026-12-05 17:23:48",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
-    "title": "정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확보·공급 추진",
-    "published": "2026-12-05 17:19:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
-    "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
-    "published": "2026-12-05 17:10:12",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
-    "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
-    "published": "2026-12-05 17:03:05",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
-    "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
-    "published": "2026-12-05 16:35:05",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
