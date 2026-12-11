@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+    "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+    "published": "2026-12-11 10:44:13",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+    "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
+    "published": "2026-12-11 10:34:03",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+    "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+    "published": "2026-12-11 10:24:46",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+    "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+    "published": "2026-12-11 10:11:29",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
+    "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본격화",
+    "published": "2026-12-11 10:03:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+    "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
+    "published": "2026-12-11 09:56:35",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210160",
+    "title": "[긴급] 포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+    "published": "2026-12-11 09:38:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+    "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+    "published": "2026-12-11 09:23:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73318",
+    "title": "F5 제품 보안 업데이트 권고",
+    "published": "2026-12-11",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
     "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
     "published": "2026-12-10 16:43:46",
@@ -602,55 +665,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210057",
-    "title": "러시아서 발견된 백도어, 2022년부터 활동…악성코드 세 종류의 연결고리 확인",
-    "published": "2026-12-08 00:47:39",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210056",
-    "title": "미 FBI, 정찰부터 자료 반출까지 AI로 자동화한 사이버 공격 경고",
-    "published": "2026-12-08 00:42:05",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
-    "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환경 점검 필요",
-    "published": "2026-12-08 00:36:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210054",
-    "title": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장",
-    "published": "2026-12-08 00:33:53",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210053",
-    "title": "과기정통부, 한·아세안 사이버보안 협력 강화 추진…8일 아세안 사무총장 면담",
-    "published": "2026-12-08 00:17:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
-    "title": "KISA, 건설 현장 AI CCTV 성능평가 신설…검증된 물리보안 제품 도입 확대",
-    "published": "2026-12-08 00:13:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
-    "title": "과기정통부, LG에너지솔루션·LG CNS·NHN클라우드 침해사고 조사…민관합동조사단 구성 가능성",
-    "published": "2026-12-08 00:06:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.kisa.or.kr/402/form?postSeq=2665",
     "title": "한국인터넷진흥원, 자체 개발 랜섬웨어 복구 도구 3종으로 올해 약 162.7억 원 피해 예방",
     "published": "2026-12-08",
@@ -670,13 +684,6 @@
     "published": "2026-12-08",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
-    "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
-    "published": "2026-12-07 23:44:49",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977393",
