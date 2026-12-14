@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
+    "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
+    "published": "2026-12-14 17:05:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210236",
+    "title": "데일리시큐, ‘2027 제로트러스트 & 사이버 회복력 컨퍼런스(ZTR 2027)’ 개최…참가기업 모집",
+    "published": "2026-12-14 16:04:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210235",
+    "title": "국내 최대 사이버위협·침해사고대응 인텔리전스 컨퍼런스 ‘K-CTI 2027’ 개최…참가기업 모집",
+    "published": "2026-12-14 16:01:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210234",
+    "title": "2027년 상반기 최대 보안 컨퍼런스, 제15회 정보보호&데이터 보안 컨퍼런스 ‘ISDP 2027’ 개최…참가기업 모집",
+    "published": "2026-12-14 15:57:41",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
+    "title": "‘본죽·본도시락’ 운영사 본아이에프, 랜섬웨어 공격 정황...주문·결제 시스템 장애",
+    "published": "2026-12-14 15:07:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210231",
     "title": "KISIA, 2026년 ICT융합산업보안 인력양성 사업 성료…전문인재 538명 배출",
     "published": "2026-12-14 11:43:45",
@@ -103,6 +138,20 @@
     "published": "2026-12-14",
     "source": "개인정보보호위원회",
     "category": "정부정책"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73327",
+    "title": "SolarWinds 제품 보안 업데이트 권고",
+    "published": "2026-12-14",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73326",
+    "title": "Apache 제품 보안 업데이트 권고",
+    "published": "2026-12-14",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73325",
@@ -591,41 +640,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
     "title": "중기부, AI 공급기업 선정 시 정보보안 평가 15% 반영 추진…NHN클라우드 이용 산하기관 4곳 점검",
     "published": "2026-12-10 13:48:56",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
-    "title": "아카마이, \"2027년 AI 비용 부담과 신종 위협이 아태지역 기업 인프라·보안 전략 바꾼다\"",
-    "published": "2026-12-10 13:42:43",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
-    "title": "정부, 사이버보안 특화 AI에 1,200억원 규모 투자 추진…AI 보안 서비스 보급에 500억원",
-    "published": "2026-12-10 13:38:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
-    "title": "국가안보실, AI 해킹 대응 국가 전략 공개…독자적 사이버보안 AI 모델 개발",
-    "published": "2026-12-10 13:30:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
-    "title": "엔피코어, 인도네시아 마케팅 포럼 AMS서 AI 사칭 공격·계정 탈취 대응책 발표",
-    "published": "2026-12-10 13:07:13",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
-    "title": "[박나룡 보안칼럼] 지금의 한계, 정보보호의 새로운 전환점 필요",
-    "published": "2026-12-10 13:06:26",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
