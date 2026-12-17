@@ -1,5 +1,103 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
+    "title": "시놀로지, AI 시대 엔터프라이즈 데이터 인프라 전략 제시...영상보안 시장 공략",
+    "published": "2026-12-17 14:25:25",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
+    "title": "벨로크, 포스코그룹에 방화벽 정책관리 솔루션 FOCS 공급",
+    "published": "2026-12-17 14:05:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+    "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+    "published": "2026-12-17 13:55:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
+    "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권한 확보",
+    "published": "2026-12-17 13:43:16",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+    "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
+    "published": "2026-12-17 13:33:09",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+    "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+    "published": "2026-12-17 13:28:02",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
+    "title": "쿤텍, 가상화 기반 서비스 로봇 보안 검증 시스템 시제품 개발",
+    "published": "2026-12-17 12:57:02",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
+    "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
+    "published": "2026-12-17 12:40:20",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+    "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+    "published": "2026-12-17 11:59:20",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+    "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+    "published": "2026-12-17 11:24:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+    "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+    "published": "2026-12-17 10:54:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
+    "title": "퓨쳐시스템, 라닉스와 양자보안 협력…SW·HW 융합으로 차세대 보안시장 공략",
+    "published": "2026-12-17 10:18:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+    "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+    "published": "2026-12-17 09:47:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+    "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+    "published": "2026-12-17 09:40:31",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
     "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
     "published": "2026-12-17 09:28:32",
@@ -26,6 +124,34 @@
     "published": "2026-12-17 07:34:49",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794265",
+    "title": "인공지능·양자컴퓨팅 시대, 개인정보 현안을 기술 전문가들과 함께 풀어간다",
+    "published": "2026-12-17",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794201",
+    "title": "개인정보위, 정부혁신 TF 구성 및 국민제안 창구 운영",
+    "published": "2026-12-17",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2668",
+    "title": "중소기업 사이버 침해사고, 예방부터 피해 보상까지 지원한다",
+    "published": "2026-12-17",
+    "source": "KISA",
+    "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73330",
+    "title": "Apache 제품 보안 업데이트 권고",
+    "published": "2026-12-17",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
@@ -535,104 +661,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
     "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
     "published": "2026-12-13 22:23:45",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
-    "title": "[이슈 체크] 한ㆍ미 사이버안보 전략의 차이…美 이행 기한·제재 감면 명문화, 韓 세부 실행계획 과제",
-    "published": "2026-12-13 18:00:49",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
-    "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
-    "published": "2026-12-13 11:49:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
-    "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
-    "published": "2026-12-13 10:44:05",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
-    "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
-    "published": "2026-12-13 03:04:45",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
-    "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
-    "published": "2026-12-13 03:01:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
-    "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건",
-    "published": "2026-12-13 02:52:10",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210206",
-    "title": "명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가능성…API 보안관리 허점",
-    "published": "2026-12-13 02:19:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
-    "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
-    "published": "2026-12-13 02:09:50",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
-    "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
-    "published": "2026-12-13 02:00:35",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
-    "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
-    "published": "2026-12-13 01:50:00",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
-    "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
-    "published": "2026-12-12 20:01:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
-    "title": "체코 내무부, 사이버 공격 탐지 후 시스템 차단…여권·신분증 창구 업무도 중단",
-    "published": "2026-12-12 15:23:28",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
-    "title": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상",
-    "published": "2026-12-12 15:17:32",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210198",
-    "title": "정보보안 꿈나무 곽도훈 학생, 구글 크롬 보안 취약점 발견…구글 취약점 보상 프로그램서 실력 입증",
-    "published": "2026-12-12 14:57:21",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
