@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+    "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
+    "published": "2026-12-18 21:15:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
+    "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+    "published": "2026-12-18 17:15:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
     "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
     "published": "2026-12-18 16:14:38",
@@ -133,6 +147,13 @@
     "category": "보안뉴스"
   },
   {
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322",
+    "title": "AI 공격에 AI로 대응…사이버보안 '상시 예방·능동 방어'로 전환",
+    "published": "2026-12-18",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794523",
     "title": "「스마트 글래스 개인정보 보호 안내서」 공개",
     "published": "2026-12-18",
@@ -152,6 +173,20 @@
     "published": "2026-12-18",
     "source": "KISA",
     "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73337",
+    "title": "Node.js 제품 보안 업데이트 권고",
+    "published": "2026-12-18",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73336",
+    "title": "SonicWall 제품 보안 업데이트 권고",
+    "published": "2026-12-18",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73335",
@@ -661,20 +696,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
     "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화",
     "published": "2026-12-15 14:21:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
-    "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
-    "published": "2026-12-15 14:10:24",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
-    "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인",
-    "published": "2026-12-15 13:57:39",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
