@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+    "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+    "published": "2026-12-19 22:18:36",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+    "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+    "published": "2026-12-19 22:16:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+    "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+    "published": "2026-12-19 22:13:46",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+    "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+    "published": "2026-12-19 22:11:46",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+    "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
+    "published": "2026-12-19 22:09:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
     "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
     "published": "2026-12-19 21:55:12",
@@ -626,41 +661,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
     "title": "잉카인터넷 ‘타키온 CDR 2.0’, GS인증 1등급 획득…문서 기반 위협 차단",
     "published": "2026-12-16 12:47:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
-    "title": "금융보안원, 중소금융사 380곳 보안 지원 본격화…이달부터 24시간 관제 착수",
-    "published": "2026-12-16 12:33:43",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210273",
-    "title": "수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득…공공 AI 보안 시장 공략",
-    "published": "2026-12-16 12:29:28",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
-    "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사",
-    "published": "2026-12-16 12:23:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
-    "title": "스틸리언-신한금융지주, AX 시대 금융보안 인재 양성 맞손…실전형 보안 역량 강화",
-    "published": "2026-12-16 10:00:41",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210270",
-    "title": "프랑스 슈퍼마켓 700곳 냉장설비 마비…EU, 이란 혁명수비대 사이버부대 제재",
-    "published": "2026-12-16 08:55:30",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
