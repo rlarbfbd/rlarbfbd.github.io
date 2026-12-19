@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+    "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+    "published": "2026-12-19 13:24:17",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+    "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+    "published": "2026-12-19 13:04:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210359",
+    "title": "키스톤시큐리티, 美 캘리포니아주 상원의원 연말 행사 초청…현지 사업 협력 모색",
+    "published": "2026-12-19 12:55:03",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+    "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+    "published": "2026-12-19 11:15:02",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
+    "title": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요",
+    "published": "2026-12-19 11:07:25",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
     "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
     "published": "2026-12-19 03:17:52",
@@ -661,41 +696,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210264",
     "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
     "published": "2026-12-15 16:10:51",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
-    "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요",
-    "published": "2026-12-15 15:46:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
-    "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
-    "published": "2026-12-15 15:10:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
-    "title": "지란지교시큐리티, 20억 원 규모 자사주 소각 추진…주주환원 확대",
-    "published": "2026-12-15 14:58:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
-    "title": "정부, 사이버위기 경보 ‘주의’로 상향…공공기관 비상대응태세 강화",
-    "published": "2026-12-15 14:31:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210258",
-    "title": "과기정통부·KISA, 15일 사이버보안 특화 AI 연계 사업 설명회 개최",
-    "published": "2026-12-15 14:24:30",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
