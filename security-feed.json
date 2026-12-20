@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+    "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+    "published": "2026-12-20 14:54:20",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+    "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+    "published": "2026-12-20 14:40:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+    "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+    "published": "2026-12-20 14:22:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+    "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+    "published": "2026-12-20 14:16:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+    "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+    "published": "2026-12-20 14:10:38",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+    "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+    "published": "2026-12-20 13:57:04",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+    "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+    "published": "2026-12-20 13:36:41",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+    "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+    "published": "2026-12-20 13:27:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+    "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
+    "published": "2026-12-20 13:08:40",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+    "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+    "published": "2026-12-20 13:04:56",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+    "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
+    "published": "2026-12-20 12:56:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+    "title": "한국경제신문 영문 플랫폼 ‘KED Global’ 해킹…회원·뉴스레터 구독자 개인정보 약 4만9천건 유출",
+    "published": "2026-12-20 12:51:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
     "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
     "published": "2026-12-19 22:18:36",
@@ -546,48 +630,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
-    "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
-    "published": "2026-12-17 09:47:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
-    "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
-    "published": "2026-12-17 09:40:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
-    "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
-    "published": "2026-12-17 09:28:32",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
-    "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
-    "published": "2026-12-17 09:11:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
-    "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
-    "published": "2026-12-17 08:06:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
-    "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
-    "published": "2026-12-17 07:34:49",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794265",
     "title": "인공지능·양자컴퓨팅 시대, 개인정보 현안을 기술 전문가들과 함께 풀어간다",
     "published": "2026-12-17",
@@ -621,48 +663,6 @@
     "published": "2026-12-17",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
-    "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-    "published": "2026-12-16 14:55:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
-    "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
-    "published": "2026-12-16 14:45:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210280",
-    "title": "국방혁신기술보안협회·세종대, 2027년 2월 ‘K-RMF 실무형 전문교육’ 개설",
-    "published": "2026-12-16 13:10:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
-    "title": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
-    "published": "2026-12-16 13:04:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210277",
-    "title": "피앤피시큐어·엔플러스랩, 공공 N2SF 시장 공동 공략…데이터 등급 기반 보안 자동화 추진",
-    "published": "2026-12-16 12:49:39",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
-    "title": "잉카인터넷 ‘타키온 CDR 2.0’, GS인증 1등급 획득…문서 기반 위협 차단",
-    "published": "2026-12-16 12:47:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794070",
