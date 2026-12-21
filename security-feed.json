@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+    "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
+    "published": "2026-12-21 19:51:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+    "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
+    "published": "2026-12-21 19:48:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210408",
+    "title": "이지서티, ‘서울형 강소기업’ 선정…AI 개인정보보호 기술 혁신·인재 육성 강화",
+    "published": "2026-12-21 19:44:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
     "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
     "published": "2026-12-21 14:19:41",
@@ -640,27 +661,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
     "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
     "published": "2026-12-17 23:00:59",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
-    "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
-    "published": "2026-12-17 22:48:49",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
-    "title": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선",
-    "published": "2026-12-17 22:44:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
-    "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
-    "published": "2026-12-17 22:40:03",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
