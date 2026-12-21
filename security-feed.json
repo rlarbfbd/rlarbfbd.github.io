@@ -1,5 +1,124 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
+    "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
+    "published": "2026-12-21 14:19:41",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+    "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+    "published": "2026-12-21 14:12:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+    "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
+    "published": "2026-12-21 14:06:41",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210403",
+    "title": "[이혁중 CISO 칼럼] 닫힌 금고에서 보이지 않는 신뢰까지: 다시 금융보안을 묻는 이유",
+    "published": "2026-12-21 14:01:17",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210402",
+    "title": "갓루트, 레드팀·글로벌 화이트해커·OffSec 교육 연계…오펜시브 보안 사업 강화",
+    "published": "2026-12-21 13:24:23",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210401",
+    "title": "시트릭스, 넷스케일러·VDI에 양자내성암호 적용…단계적 전환 지원",
+    "published": "2026-12-21 13:19:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210400",
+    "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 완료…TTA 시험성적서 획득",
+    "published": "2026-12-21 13:14:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210399",
+    "title": "지란지교소프트, 생성형 AI 정보유출 방지 솔루션 ‘AX필터 2.0’ 조달 등록",
+    "published": "2026-12-21 13:12:32",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210398",
+    "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
+    "published": "2026-12-21 13:08:56",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210397",
+    "title": "로그프레소, XDR 플랫폼 ‘소나 5.0’ CC인증 획득…공공시장 공략 강화",
+    "published": "2026-12-21 13:05:34",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
+    "title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
+    "published": "2026-12-21 13:02:51",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210394",
+    "title": "티사이언티픽, SBOM 기반 공급망 보안 운영체계 ‘스코프’ 구축",
+    "published": "2026-12-21 12:57:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210391",
+    "title": "엔키화이트햇, 국립한국해양대와 맞손…AI·정보보호 실무 인재 양성",
+    "published": "2026-12-21 12:51:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210390",
+    "title": "앤앤에스피, ‘앤넷 플랫폼’으로 IT·OT 통합보안 시장 공략",
+    "published": "2026-12-21 12:48:03",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210389",
+    "title": "지란지교시큐리티, 양자전환 사업 본격화…PQC 인증시스템 ‘퀀텀시프트 CA’ 출시",
+    "published": "2026-12-21 11:21:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210388",
+    "title": "유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 1월 상용화",
+    "published": "2026-12-21 11:09:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
+    "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
+    "published": "2026-12-21 11:07:17",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
     "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
     "published": "2026-12-21 09:05:48",
@@ -12,6 +131,20 @@
     "published": "2026-12-21 08:39:42",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794705",
+    "title": "개인정보위, 각 부처 개인정보보호책임자(CPO)들과 공공부문 개인정보 유출 대응 강화",
+    "published": "2026-12-21",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73340",
+    "title": "F5 제품 보안 업데이트 권고",
+    "published": "2026-12-21",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73339",
@@ -528,125 +661,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
     "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
     "published": "2026-12-17 22:40:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210321",
-    "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…2027년 기술개발 예산 182억원",
-    "published": "2026-12-17 22:35:26",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
-    "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
-    "published": "2026-12-17 22:31:24",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
-    "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
-    "published": "2026-12-17 22:24:26",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
-    "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
-    "published": "2026-12-17 22:17:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
-    "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
-    "published": "2026-12-17 22:07:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
-    "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
-    "published": "2026-12-17 17:19:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
-    "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
-    "published": "2026-12-17 17:12:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
-    "title": "시놀로지, AI 시대 엔터프라이즈 데이터 인프라 전략 제시...영상보안 시장 공략",
-    "published": "2026-12-17 14:25:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
-    "title": "벨로크, 포스코그룹에 방화벽 정책관리 솔루션 FOCS 공급",
-    "published": "2026-12-17 14:05:18",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
-    "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
-    "published": "2026-12-17 13:55:33",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
-    "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권한 확보",
-    "published": "2026-12-17 13:43:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
-    "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
-    "published": "2026-12-17 13:33:09",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
-    "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
-    "published": "2026-12-17 13:28:02",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
-    "title": "쿤텍, 가상화 기반 서비스 로봇 보안 검증 시스템 시제품 개발",
-    "published": "2026-12-17 12:57:02",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
-    "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
-    "published": "2026-12-17 12:40:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
-    "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
-    "published": "2026-12-17 11:59:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
-    "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
-    "published": "2026-12-17 11:24:50",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
