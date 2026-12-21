@@ -1,5 +1,33 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+    "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+    "published": "2026-12-21 09:05:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+    "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+    "published": "2026-12-21 08:39:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73339",
+    "title": "Ascensio System 제품 보안 업데이트 권고",
+    "published": "2026-12-21",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=73338",
+    "title": "Obsoft 랜섬웨어 분석 보고서",
+    "published": "2026-12-21",
+    "source": "보호나라",
+    "category": "가이드·지침"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
     "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
     "published": "2026-12-20 14:54:20",
@@ -371,6 +399,13 @@
     "category": "정부정책"
   },
   {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2670",
+    "title": "한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정",
+    "published": "2026-12-18",
+    "source": "KISA",
+    "category": "기관 발표"
+  },
+  {
     "url": "https://www.kisa.or.kr/402/form?postSeq=2669",
     "title": "한국인터넷진흥원, 8개 산업 현장에 소프트웨어 공급망 보안 이식",
     "published": "2026-12-18",
@@ -612,20 +647,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
     "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
     "published": "2026-12-17 11:24:50",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
-    "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
-    "published": "2026-12-17 10:54:59",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
-    "title": "퓨쳐시스템, 라닉스와 양자보안 협력…SW·HW 융합으로 차세대 보안시장 공략",
-    "published": "2026-12-17 10:18:12",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
