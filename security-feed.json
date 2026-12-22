@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+    "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+    "published": "2026-12-23 01:34:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+    "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+    "published": "2026-12-23 01:31:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+    "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화",
+    "published": "2026-12-22 21:00:35",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
     "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
     "published": "2026-12-22 20:06:30",
@@ -619,27 +640,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
     "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
     "published": "2026-12-19 11:15:02",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
-    "title": "[단독] 피클 이용자, 금융거래 문서 접근 권한에 우려…피클 측 “저장·전송 데이터 모두 암호화”",
-    "published": "2026-12-19 11:07:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
-    "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
-    "published": "2026-12-19 03:17:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
-    "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
-    "published": "2026-12-18 21:15:37",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
