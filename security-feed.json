@@ -1,5 +1,82 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+    "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
+    "published": "2026-12-22 20:06:30",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+    "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
+    "published": "2026-12-22 19:53:55",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+    "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
+    "published": "2026-12-22 19:38:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+    "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
+    "published": "2026-12-22 19:32:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+    "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+    "published": "2026-12-22 19:20:35",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+    "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+    "published": "2026-12-22 16:02:40",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210438",
+    "title": "국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지",
+    "published": "2026-12-22 15:17:52",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210437",
+    "title": "과기정통부, 정보보호 공시 고시 개정 추진…공공기관 검증 예외 근거 마련·심의위원회 기능 확대",
+    "published": "2026-12-22 15:12:40",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210436",
+    "title": "펜타시큐리티·크립토랩, 양자내성암호 사업 협력…서울·도쿄에 ‘PQC 전환 센터’ 개소",
+    "published": "2026-12-22 15:05:04",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
+    "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+    "published": "2026-12-22 14:59:29",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
+    "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
+    "published": "2026-12-22 13:38:56",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
     "title": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
     "published": "2026-12-22 12:46:37",
@@ -119,6 +196,20 @@
     "category": "보안뉴스"
   },
   {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795018",
+    "title": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다",
+    "published": "2026-12-22",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795009",
+    "title": "개인정보위, 공공·민간 CPO와 함께 개인정보 유출 대응체계 강화 나선다",
+    "published": "2026-12-22",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794905",
     "title": "퇴직공무원 전문성으로 개인정보 지킨 10개월, '개인정보 안전 지킴이' 해단식 개최",
     "published": "2026-12-22",
@@ -138,6 +229,20 @@
     "published": "2026-12-22",
     "source": "KISA",
     "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73343",
+    "title": "VMware 제품 보안 업데이트 권고",
+    "published": "2026-12-22",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73342",
+    "title": "Keycloak 제품 보안 업데이트 권고",
+    "published": "2026-12-22",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=73341",
@@ -535,83 +640,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
     "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
     "published": "2026-12-18 21:15:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
-    "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
-    "published": "2026-12-18 17:15:33",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
-    "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
-    "published": "2026-12-18 16:14:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
-    "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
-    "published": "2026-12-18 15:00:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
-    "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
-    "published": "2026-12-18 14:54:59",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
-    "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
-    "published": "2026-12-18 14:43:51",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
-    "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
-    "published": "2026-12-18 14:13:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
-    "title": "투라인클라우드 ‘HyperDex’, GS인증 1등급 획득...보안형 DaaS 시장 공략",
-    "published": "2026-12-18 13:23:02",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210346",
-    "title": "크라우드스트라이크, AWS와 전략적 협력 확대...AI 보안 체계 강화",
-    "published": "2026-12-18 13:14:10",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210344",
-    "title": "레드햇, 양자컴퓨팅 위협 대비 무상 컨설팅 제공",
-    "published": "2026-12-18 13:02:47",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
-    "title": "KISIA, 일본·유럽 정보보호 규제 대응 실무 세미나 개최",
-    "published": "2026-12-18 12:56:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210342",
-    "title": "정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·처벌 강화·상시 능동 방어 추진",
-    "published": "2026-12-18 11:56:45",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
