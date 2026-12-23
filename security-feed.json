@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+    "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+    "published": "2026-12-23 20:20:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+    "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+    "published": "2026-12-23 19:56:26",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
     "title": "한국전자인증, SSL 인증서 유효기간 100일 시대 대응…인증서 자동화 솔루션 공급 확대",
     "published": "2026-12-23 16:53:22",
@@ -626,20 +640,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
     "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
     "published": "2026-12-20 13:27:10",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
-    "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
-    "published": "2026-12-20 13:08:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
-    "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
-    "published": "2026-12-20 13:04:56",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
