@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
+    "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
+    "published": "2026-12-24 16:41:28",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
+    "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
+    "published": "2026-12-24 16:14:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
+    "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원",
+    "published": "2026-12-24 15:52:26",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
+    "title": "이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속",
+    "published": "2026-12-24 15:44:21",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
+    "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
+    "published": "2026-12-24 15:40:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
+    "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
+    "published": "2026-12-24 15:36:27",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
+    "title": "CMIR “2027년 공공 서버 구매수요 3배 확대…SGA솔루션즈 서버보안 사업 기회 주목”",
+    "published": "2026-12-24 15:03:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
+    "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
+    "published": "2026-12-24 14:59:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210476",
+    "title": "KISIA-KAMPA, AI 자율제조 시대 보안 강화…제조보안 생태계 조성 맞손",
+    "published": "2026-12-24 14:54:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+    "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+    "published": "2026-12-24 14:51:14",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+    "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+    "published": "2026-12-24 13:36:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
+    "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
+    "published": "2026-12-24 13:18:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
     "title": "금융보안원, AI 시대 맞춰 금융보안 수준진단 고도화…자율보안 역량 강화",
     "published": "2026-12-24 09:20:45",
@@ -14,6 +98,13 @@
     "category": "보안뉴스"
   },
   {
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978735",
+    "title": "아동·청소년 '잊힐 권리' 법제화…부모가 올린 자녀 사진도 삭제 지원",
+    "published": "2026-12-24",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795315",
     "title": "아동·청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
     "published": "2026-12-24",
@@ -26,6 +117,20 @@
     "published": "2026-12-24",
     "source": "개인정보보호위원회",
     "category": "정부정책"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73345",
+    "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
+    "published": "2026-12-24",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73344",
+    "title": "ServiceNow 제품 보안 업데이트 권고",
+    "published": "2026-12-24",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
@@ -546,48 +651,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210390",
-    "title": "앤앤에스피, ‘앤넷 플랫폼’으로 IT·OT 통합보안 시장 공략",
-    "published": "2026-12-21 12:48:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210389",
-    "title": "지란지교시큐리티, 양자전환 사업 본격화…PQC 인증시스템 ‘퀀텀시프트 CA’ 출시",
-    "published": "2026-12-21 11:21:18",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210388",
-    "title": "유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 1월 상용화",
-    "published": "2026-12-21 11:09:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
-    "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
-    "published": "2026-12-21 11:07:17",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
-    "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
-    "published": "2026-12-21 09:05:48",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
-    "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
-    "published": "2026-12-21 08:39:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794705",
     "title": "개인정보위, 각 부처 개인정보보호책임자(CPO)들과 공공부문 개인정보 유출 대응 강화",
     "published": "2026-12-21",
@@ -614,48 +677,6 @@
     "published": "2026-12-21",
     "source": "보호나라",
     "category": "가이드·지침"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
-    "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
-    "published": "2026-12-20 14:54:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
-    "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
-    "published": "2026-12-20 14:40:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
-    "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
-    "published": "2026-12-20 14:22:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
-    "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
-    "published": "2026-12-20 14:16:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
-    "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
-    "published": "2026-12-20 14:10:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
-    "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
-    "published": "2026-12-20 13:57:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322",
