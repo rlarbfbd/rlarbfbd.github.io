@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+    "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+    "published": "2026-12-25 00:13:04",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+    "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+    "published": "2026-12-24 23:26:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+    "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+    "published": "2026-12-24 23:20:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
     "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
     "published": "2026-12-24 16:41:28",
@@ -626,27 +647,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210397",
     "title": "로그프레소, XDR 플랫폼 ‘소나 5.0’ CC인증 획득…공공시장 공략 강화",
     "published": "2026-12-21 13:05:34",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
-    "title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
-    "published": "2026-12-21 13:02:51",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210394",
-    "title": "티사이언티픽, SBOM 기반 공급망 보안 운영체계 ‘스코프’ 구축",
-    "published": "2026-12-21 12:57:58",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210391",
-    "title": "엔키화이트햇, 국립한국해양대와 맞손…AI·정보보호 실무 인재 양성",
-    "published": "2026-12-21 12:51:12",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
