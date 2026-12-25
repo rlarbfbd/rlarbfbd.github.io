@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+    "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+    "published": "2026-12-25 17:26:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+    "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+    "published": "2026-12-25 14:24:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
     "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
     "published": "2026-12-25 03:05:41",
@@ -43,7 +57,7 @@
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
-    "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+    "title": "국민체육진흥공단 명시된 침해 대응 인력 모집 공고…작성 기업 “실제 침해사고 아닌 대응 훈련 후속 조치\" 해명”",
     "published": "2026-12-24 23:20:01",
     "source": "데일리시큐",
     "category": "보안뉴스"
@@ -633,20 +647,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210403",
     "title": "[이혁중 CISO 칼럼] 닫힌 금고에서 보이지 않는 신뢰까지: 다시 금융보안을 묻는 이유",
     "published": "2026-12-21 14:01:17",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210402",
-    "title": "갓루트, 레드팀·글로벌 화이트해커·OffSec 교육 연계…오펜시브 보안 사업 강화",
-    "published": "2026-12-21 13:24:23",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210401",
-    "title": "시트릭스, 넷스케일러·VDI에 양자내성암호 적용…단계적 전환 지원",
-    "published": "2026-12-21 13:19:19",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
