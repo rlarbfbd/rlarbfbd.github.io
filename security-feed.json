@@ -1,7 +1,28 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210499",
+    "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급",
+    "published": "2026-12-26 13:49:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+    "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+    "published": "2026-12-26 12:16:18",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+    "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+    "published": "2026-12-26 10:39:48",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
-    "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+    "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
     "published": "2026-12-25 17:26:33",
     "source": "데일리시큐",
     "category": "보안뉴스"
@@ -626,27 +647,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
     "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
     "published": "2026-12-21 14:19:41",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
-    "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
-    "published": "2026-12-21 14:12:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
-    "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
-    "published": "2026-12-21 14:06:41",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210403",
-    "title": "[이혁중 CISO 칼럼] 닫힌 금고에서 보이지 않는 신뢰까지: 다시 금융보안을 묻는 이유",
-    "published": "2026-12-21 14:01:17",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
