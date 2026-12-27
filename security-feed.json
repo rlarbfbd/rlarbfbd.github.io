@@ -1,5 +1,54 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
+    "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성",
+    "published": "2026-12-27 17:37:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
+    "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록",
+    "published": "2026-12-27 17:31:39",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+    "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+    "published": "2026-12-27 16:55:46",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+    "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+    "published": "2026-12-27 16:09:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+    "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+    "published": "2026-12-27 15:59:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+    "title": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해",
+    "published": "2026-12-27 15:09:39",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+    "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+    "published": "2026-12-27 11:22:53",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210516",
     "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
     "published": "2026-12-27 10:48:21",
@@ -542,55 +591,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
     "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
     "published": "2026-12-22 13:38:56",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
-    "title": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
-    "published": "2026-12-22 12:46:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210430",
-    "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
-    "published": "2026-12-22 12:18:53",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210429",
-    "title": "시큐아이, 2027년 보안 트렌드 발표…“AI 공격 속도에 맞춘 자율형 방어체계 부상”",
-    "published": "2026-12-22 12:09:39",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210428",
-    "title": "준오헤어 홈페이지 해킹…고객 개인정보·상품 주문내역·배송정보 유출",
-    "published": "2026-12-22 12:03:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210427",
-    "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
-    "published": "2026-12-22 12:01:35",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210425",
-    "title": "S2W, 한국마이크로소프트와 에이전틱 AI 보안 협력…금융권 사업 확대",
-    "published": "2026-12-22 11:50:24",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210424",
-    "title": "안랩, ‘프로스트 레이더 2026’ 엔드포인트 보안 부문 최초 등재",
-    "published": "2026-12-22 11:47:41",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
