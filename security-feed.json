@@ -1,5 +1,54 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+    "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+    "published": "2026-12-27 22:48:31",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+    "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+    "published": "2026-12-27 22:04:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+    "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+    "published": "2026-12-27 21:55:38",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+    "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+    "published": "2026-12-27 20:26:45",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+    "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+    "published": "2026-12-27 19:32:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+    "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+    "published": "2026-12-27 19:20:42",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210525",
+    "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+    "published": "2026-12-27 18:20:59",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
     "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성",
     "published": "2026-12-27 17:37:33",
@@ -542,55 +591,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
     "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
     "published": "2026-12-22 19:32:22",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
-    "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
-    "published": "2026-12-22 19:20:35",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
-    "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-    "published": "2026-12-22 16:02:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210438",
-    "title": "국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지",
-    "published": "2026-12-22 15:17:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210437",
-    "title": "과기정통부, 정보보호 공시 고시 개정 추진…공공기관 검증 예외 근거 마련·심의위원회 기능 확대",
-    "published": "2026-12-22 15:12:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210436",
-    "title": "펜타시큐리티·크립토랩, 양자내성암호 사업 협력…서울·도쿄에 ‘PQC 전환 센터’ 개소",
-    "published": "2026-12-22 15:05:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
-    "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
-    "published": "2026-12-22 14:59:29",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
-    "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-    "published": "2026-12-22 13:38:56",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
