@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
+    "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+    "published": "2026-12-28 10:29:52",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210542",
+    "title": "국제 학술지 ‘네이처’ 출판사, 사이버 사고로 논문 열람·투고 차질…이번 주부터 단계적 복구 전망",
+    "published": "2026-12-28 10:18:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210541",
+    "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상",
+    "published": "2026-12-28 09:34:09",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
     "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
     "published": "2026-12-28 08:06:37",
@@ -61,6 +82,13 @@
     "published": "2026-12-28 05:50:22",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795550",
+    "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, ｢에이전틱 AI 개인정보 처리 안내서｣ 발간",
+    "published": "2026-12-28",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
@@ -570,27 +598,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210455",
     "title": "오픈베이스, 고객사 IT 리더 초청 세미나 개최…AI 보안 전략 공유",
     "published": "2026-12-23 11:43:14",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
-    "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
-    "published": "2026-12-23 11:35:35",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
-    "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
-    "published": "2026-12-23 11:30:41",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-    "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
-    "published": "2026-12-23 11:22:18",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
