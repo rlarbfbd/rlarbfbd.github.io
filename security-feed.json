@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
+    "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+    "published": "2026-12-29 20:29:19",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
+    "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+    "published": "2026-12-29 20:25:37",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210589",
+    "title": "넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별",
+    "published": "2026-12-29 18:25:31",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210587",
+    "title": "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
+    "published": "2026-12-29 18:20:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210585",
+    "title": "수산아이앤티, 유해사이트 차단·SSL 가시성 솔루션에 양자내성암호 적용",
+    "published": "2026-12-29 18:00:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210583",
+    "title": "센스톤, 국내 보안솔루션 기업 최초 OT 보안 국제표준 ‘IEC 62443-4-1·4-2’ 인증 획득",
+    "published": "2026-12-29 17:55:16",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
     "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
     "published": "2026-12-29 11:02:33",
@@ -49,11 +91,32 @@
     "category": "보안뉴스"
   },
   {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795812",
+    "title": "개인정보위, 업무혁신에 기여한 직원 대상 올해의 최고성과 선정",
+    "published": "2026-12-29",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795741",
     "title": "공공부문 개인정보 보호 전담인력 402명 확충, 전담인력 두 배로 늘었다",
     "published": "2026-12-29",
     "source": "개인정보보호위원회",
     "category": "정부정책"
+  },
+  {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2672",
+    "title": "한국인터넷진흥원, 지역 주민과 함께 생활 속 현안 해결",
+    "published": "2026-12-29",
+    "source": "KISA",
+    "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73347",
+    "title": "Webmin 제품 보안 업데이트 권고",
+    "published": "2026-12-29",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73346",
@@ -535,48 +598,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
     "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
     "published": "2026-12-25 02:51:41",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
-    "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
-    "published": "2026-12-25 02:44:22",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
-    "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
-    "published": "2026-12-25 00:13:04",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
-    "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
-    "published": "2026-12-24 23:26:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
-    "title": "국민체육진흥공단 명시된 침해 대응 인력 모집 공고…작성 기업 “실제 침해사고 아닌 대응 훈련 후속 조치\" 해명”",
-    "published": "2026-12-24 23:20:01",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
-    "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
-    "published": "2026-12-24 16:41:28",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
-    "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
-    "published": "2026-12-24 16:14:18",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
