@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
+    "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
+    "published": "2026-12-29 11:02:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+    "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+    "published": "2026-12-29 10:54:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210578",
+    "title": "인스피언, 라온시큐리티 ‘핵스피언’으로 사명 변경…오펜시브 시큐리티 사업 본격화",
+    "published": "2026-12-29 08:58:51",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210577",
+    "title": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화",
+    "published": "2026-12-29 08:47:34",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+    "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+    "published": "2026-12-29 07:48:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
     "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
     "published": "2026-12-29 01:40:17",
@@ -12,6 +47,20 @@
     "published": "2026-12-29 00:19:03",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795741",
+    "title": "공공부문 개인정보 보호 전담인력 402명 확충, 전담인력 두 배로 늘었다",
+    "published": "2026-12-29",
+    "source": "개인정보보호위원회",
+    "category": "정부정책"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73346",
+    "title": "MongoDB 제품 보안 업데이트 권고",
+    "published": "2026-12-29",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210571",
@@ -528,41 +577,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
     "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
     "published": "2026-12-24 16:14:18",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
-    "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원",
-    "published": "2026-12-24 15:52:26",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
-    "title": "이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속",
-    "published": "2026-12-24 15:44:21",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
-    "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
-    "published": "2026-12-24 15:40:57",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
-    "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
-    "published": "2026-12-24 15:36:27",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
-    "title": "CMIR “2027년 공공 서버 구매수요 3배 확대…SGA솔루션즈 서버보안 사업 기회 주목”",
-    "published": "2026-12-24 15:03:07",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
