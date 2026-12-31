@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210636",
+    "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+    "published": "2026-12-31 17:21:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210635",
+    "title": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
+    "published": "2026-12-31 16:27:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+    "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+    "published": "2026-12-31 16:18:11",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+    "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+    "published": "2026-12-31 16:10:52",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210632",
+    "title": "데일리시큐, 2027년 CISO 조찬세미나 및 네트워킹 확대…각 분야 CISO, 정보보호부서장 초청 등록 진행",
+    "published": "2026-12-31 15:47:34",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210631",
     "title": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨",
     "published": "2026-12-31 10:28:07",
@@ -159,6 +194,41 @@
     "published": "2026-12-31",
     "source": "KISA",
     "category": "기관 발표"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73356",
+    "title": "Linux 제품 보안 업데이트 권고",
+    "published": "2026-12-31",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73355",
+    "title": "Glibc 제품 보안 업데이트 권고",
+    "published": "2026-12-31",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73354",
+    "title": "Langfuse 제품 보안 업데이트 권고",
+    "published": "2026-12-31",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73353",
+    "title": "UniFi OS 제품 보안 업데이트 권고",
+    "published": "2026-12-31",
+    "source": "보호나라",
+    "category": "보안공지"
+  },
+  {
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73352",
+    "title": "Apache Perl 제품 보안 업데이트 권고",
+    "published": "2026-12-31",
+    "source": "보호나라",
+    "category": "보안공지"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
@@ -619,41 +689,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210541",
     "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상",
     "published": "2026-12-28 09:34:09",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
-    "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
-    "published": "2026-12-28 08:06:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
-    "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
-    "published": "2026-12-28 06:33:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
-    "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
-    "published": "2026-12-28 06:29:20",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
-    "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
-    "published": "2026-12-28 06:21:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
-    "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
-    "published": "2026-12-28 06:19:36",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
