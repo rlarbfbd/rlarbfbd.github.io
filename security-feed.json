@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210631",
+    "title": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨",
+    "published": "2026-12-31 10:28:07",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210630",
+    "title": "아파치재단 공개 시연 서버 통해 내부 시스템 침입…백업·인증정보까지 접근",
+    "published": "2026-12-31 10:20:23",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210629",
+    "title": "에프원시큐리티, 과기정통부 ‘우수 기업부설연구소’ 재지정…AI 보안 기술 개발 확대",
+    "published": "2026-12-31 10:12:57",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210628",
+    "title": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
+    "published": "2026-12-31 09:10:08",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
+    "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+    "published": "2026-12-31 09:05:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+    "title": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
+    "published": "2026-12-31 09:00:47",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210625",
+    "title": "농축수산물 거래 플랫폼 ‘비굿’ 해킹…거래처 계좌번호·계약정보·통장 사본 유출",
+    "published": "2026-12-31 08:44:55",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210624",
+    "title": "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성",
+    "published": "2026-12-31 08:40:28",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210623",
+    "title": "웹젠 글로벌 게임 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출 확인",
+    "published": "2026-12-31 08:38:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210622",
     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
     "published": "2026-12-31 06:21:13",
@@ -89,6 +152,13 @@
     "published": "2026-12-31 03:50:22",
     "source": "데일리시큐",
     "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2674",
+    "title": "한국인터넷진흥원 모바일 전자증명, ‘2026년 대국민 체감형 서비스’ 선정",
+    "published": "2026-12-31",
+    "source": "KISA",
+    "category": "기관 발표"
   },
   {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
@@ -588,74 +658,11 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
-    "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
-    "published": "2026-12-28 06:17:06",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
-    "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
-    "published": "2026-12-28 06:15:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
-    "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
-    "published": "2026-12-28 06:04:53",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
-    "title": "[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)",
-    "published": "2026-12-28 05:50:22",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795550",
     "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, ｢에이전틱 AI 개인정보 처리 안내서｣ 발간",
     "published": "2026-12-28",
     "source": "개인정보보호위원회",
     "category": "정부정책"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
-    "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
-    "published": "2026-12-27 22:48:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
-    "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
-    "published": "2026-12-27 22:04:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
-    "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
-    "published": "2026-12-27 21:55:38",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
-    "title": "[단독] 주요 온라인 숙박 예약 플랫폼 연계 관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성, 피해 범위 조사중",
-    "published": "2026-12-27 20:26:45",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
-    "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
-    "published": "2026-12-27 19:32:42",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978735",
