@@ -1,5 +1,96 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210651",
+    "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
+    "published": "2027-01-01 12:56:00",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210650",
+    "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
+    "published": "2027-01-01 12:07:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210649",
+    "title": "소노인터내셔널 개인정보 유출…고객 이름·호텔 투숙 기록·차량번호 등 노출",
+    "published": "2027-01-01 11:49:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210648",
+    "title": "hy 전자서명 시스템 해킹…임직원·프레시 매니저 약 24,000명 개인정보 유출",
+    "published": "2027-01-01 11:42:30",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210647",
+    "title": "볼보자동차코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
+    "published": "2027-01-01 11:32:20",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210646",
+    "title": "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 에쓰비씨테크놀러지 해킹 여파",
+    "published": "2027-01-01 11:22:15",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210645",
+    "title": "개발·배포 서버 해킹이 클라우드와 운영 서버 침해로 확산…KISA, 인증정보 탈취 공격 대응 방안 공개",
+    "published": "2027-01-01 09:55:47",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210644",
+    "title": "정상적인 윈도우 기능 악용해 업무 서버 장악…KISA, DLL 기반 해킹 공격 대응 방안 공개",
+    "published": "2027-01-01 09:48:53",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210643",
+    "title": "구글 이어 앤트로픽도 해킹 표적…CEO “AI 개발 늦추더라도 보안 강화”",
+    "published": "2027-01-01 09:42:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210642",
+    "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
+    "published": "2027-01-01 09:30:05",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210641",
+    "title": "트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취",
+    "published": "2027-01-01 09:25:49",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210640",
+    "title": "파르나스호텔 개인정보 유출 항목 확대…객실 예약·결제·환불 내역까지",
+    "published": "2027-01-01 09:16:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210639",
+    "title": "[2027 보안전망] 정상 계정으로 빠져나가는 데이터, 어디서 멈출 수 있나",
+    "published": "2027-01-01 09:10:33",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
     "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
     "published": "2026-12-31 20:35:38",
@@ -598,97 +689,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
     "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
     "published": "2026-12-28 18:13:40",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
-    "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
-    "published": "2026-12-28 18:09:39",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210561",
-    "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개",
-    "published": "2026-12-28 18:02:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
-    "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
-    "published": "2026-12-28 17:59:32",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
-    "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급망도 영향…마인드로직 “대학 고객 피해 없어”",
-    "published": "2026-12-28 17:33:54",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210557",
-    "title": "에쓰핀테크놀로지, 마이크로소프트 고객 기술지원 인증 획득",
-    "published": "2026-12-28 17:10:26",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210556",
-    "title": "윈스테크넷, 제조·유통 기업 대상 'AI 시대 보안' 세미나 마쳐",
-    "published": "2026-12-28 17:05:21",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210552",
-    "title": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장",
-    "published": "2026-12-28 16:13:25",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210551",
-    "title": "지슨, 코세스코리아와 업무협약 맺고 시험 출제 보안 시장 진출",
-    "published": "2026-12-28 16:01:55",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210549",
-    "title": "포티넷, 네트워크·보안 통합 AI 에이전트 '포티에이전트' 출시",
-    "published": "2026-12-28 14:26:26",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210547",
-    "title": "3분기 산업제어시스템 사이버 위협 증가...동아시아 전력 분야 집중 노출",
-    "published": "2026-12-28 14:02:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210544",
-    "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
-    "published": "2026-12-28 13:15:56",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
-    "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
-    "published": "2026-12-28 10:29:52",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210542",
-    "title": "국제 학술지 ‘네이처’ 출판사, 사이버 사고로 논문 열람·투고 차질…이번 주부터 단계적 복구 전망",
-    "published": "2026-12-28 10:18:05",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
