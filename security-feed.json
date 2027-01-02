@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210671",
+    "title": "[단독] 고려대 정보시스템 침해사고…교수·강사·직원 주민등록번호·계좌번호 등 개인정보 유출",
+    "published": "2027-01-02 20:12:13",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210670",
+    "title": "의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출",
+    "published": "2027-01-02 18:20:44",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210669",
     "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
     "published": "2027-01-02 17:11:12",
@@ -640,20 +654,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
     "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
     "published": "2026-12-29 20:29:19",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
-    "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-    "published": "2026-12-29 20:25:37",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210589",
-    "title": "넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별",
-    "published": "2026-12-29 18:25:31",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
