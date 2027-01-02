@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210669",
+    "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
+    "published": "2027-01-02 17:11:12",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210668",
+    "title": "의료기기 쇼핑몰 메디칼데포 해킹…회원 근무처·생년월일·비밀번호 유출",
+    "published": "2027-01-02 17:07:24",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210667",
+    "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+    "published": "2027-01-02 17:01:31",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210666",
+    "title": "도서출판 그린 해킹…회원·거래처 정보 유출",
+    "published": "2027-01-02 16:54:54",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210665",
+    "title": "세븐일렉 ‘헬스앤유’ 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보까지 유출",
+    "published": "2027-01-02 12:09:03",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210664",
+    "title": "이메일 발송 전문업체 처음소프트 해킹 여파...사랑의장기기증운동본부·액토즈소프트 개인정보 유출 가능성",
+    "published": "2027-01-02 11:53:58",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210663",
     "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
     "published": "2027-01-02 10:35:41",
@@ -612,48 +654,6 @@
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210589",
     "title": "넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별",
     "published": "2026-12-29 18:25:31",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210587",
-    "title": "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
-    "published": "2026-12-29 18:20:11",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210585",
-    "title": "수산아이앤티, 유해사이트 차단·SSL 가시성 솔루션에 양자내성암호 적용",
-    "published": "2026-12-29 18:00:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210583",
-    "title": "센스톤, 국내 보안솔루션 기업 최초 OT 보안 국제표준 ‘IEC 62443-4-1·4-2’ 인증 획득",
-    "published": "2026-12-29 17:55:16",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
-    "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
-    "published": "2026-12-29 11:02:33",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
-    "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
-    "published": "2026-12-29 10:54:44",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210578",
-    "title": "인스피언, 라온시큐리티 ‘핵스피언’으로 사명 변경…오펜시브 시큐리티 사업 본격화",
-    "published": "2026-12-29 08:58:51",
     "source": "데일리시큐",
     "category": "보안뉴스"
   },
