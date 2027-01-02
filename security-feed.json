@@ -1,5 +1,61 @@
 [
   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210663",
+    "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
+    "published": "2027-01-02 10:35:41",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210662",
+    "title": "일본 자동차 제조사 마쓰다 인증 서버 침해…임직원·협력사 계정정보 최대 1만 831건 유출 가능성",
+    "published": "2027-01-02 10:33:09",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210661",
+    "title": "미 버지니아주, 주정부 기관 겨냥한 사이버 공격에 비상사태 선포…주방위군 투입",
+    "published": "2027-01-02 10:28:10",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210660",
+    "title": "프랑스 신분증·운전면허 행정 포털, 데이터 침해 확인 후 온라인 업무 중단",
+    "published": "2027-01-02 10:25:01",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
+    "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그인 세션 노려",
+    "published": "2027-01-02 10:18:55",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210658",
+    "title": "폭스잇 관리 콘솔 침해…고객사 엔트라 앱에서 비인가 로그인 확인",
+    "published": "2027-01-02 10:14:50",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210657",
+    "title": "2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사용 관리자 계정 악용 확인",
+    "published": "2027-01-02 10:06:22",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210656",
+    "title": "엔키화이트햇, AI 보안·사이버 방산·글로벌 시장 확대 본격화…전담 조직 개편",
+    "published": "2027-01-02 09:47:31",
+    "source": "데일리시큐",
+    "category": "보안뉴스"
+  },
+  {
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
     "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
     "published": "2027-01-01 20:00:30",
@@ -602,34 +658,6 @@
     "category": "보안뉴스"
   },
   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210577",
-    "title": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화",
-    "published": "2026-12-29 08:47:34",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
-    "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
-    "published": "2026-12-29 07:48:07",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
-    "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
-    "published": "2026-12-29 01:40:17",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210573",
-    "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
-    "published": "2026-12-29 00:19:03",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795812",
     "title": "개인정보위, 업무혁신에 기여한 직원 대상 올해의 최고성과 선정",
     "published": "2026-12-29",
@@ -663,34 +691,6 @@
     "published": "2026-12-29",
     "source": "보호나라",
     "category": "보안공지"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210571",
-    "title": "국세청, 국정원·행안부와 3중 보안관제 운영…AI 기반 정보보호체계 구축 추진",
-    "published": "2026-12-28 19:23:15",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210570",
-    "title": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진",
-    "published": "2026-12-28 19:20:10",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210569",
-    "title": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축",
-    "published": "2026-12-28 19:16:09",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
-  },
-  {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210568",
-    "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임",
-    "published": "2026-12-28 19:12:47",
-    "source": "데일리시큐",
-    "category": "보안뉴스"
   },
   {
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795550",
